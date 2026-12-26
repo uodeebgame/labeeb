@@ -1,0 +1,220 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S8 Settings — الإعدادات</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0e2226',
+        'surface-dim': '#09171a',
+        'surface-bright': '#163238',
+        'surface-container-lowest': '#0b1b1e',
+        'surface-container-low': '#142c31',
+        'surface-container': '#1b3a40',
+        'surface-container-high': '#23474f',
+        'surface-container-highest': '#2c5660',
+        'on-surface': '#f0f7f4',
+        'on-surface-variant': '#b8d0cb',
+        'inverse-surface': '#fdf6e3',
+        'inverse-on-surface': '#2a1d0d',
+        'board': '#fdf6e3',
+        'on-board': '#2a1d0d',
+        'board-dim': '#f3e5c3',
+        'on-board-dim': '#4a3216',
+        'board-border': '#8c5e2a',
+        'on-board-border': '#ffffff',
+        'outline': '#5b827d',
+        'outline-variant': '#2f5358',
+        'primary': '#007a6e',
+        'on-primary': '#ffffff',
+        'primary-container': '#00a896',
+        'on-primary-container': '#042420',
+        'inverse-primary': '#6bd8cb',
+        'secondary': '#b45309',
+        'on-secondary': '#ffffff',
+        'secondary-container': '#fbbf24',
+        'on-secondary-container': '#3b2100',
+        'tertiary': '#dc2626',
+        'on-tertiary': '#ffffff',
+        'tertiary-container': '#fca5a5',
+        'on-tertiary-container': '#450a0a',
+        'success': '#16a34a',
+        'on-success': '#272727',
+        'error': '#f87171',
+        'on-error': '#450a0a',
+        'error-container': '#7f1d1d',
+        'on-error-container': '#fee2e2',
+      },
+      borderRadius: {
+        'sm': '0.25rem',
+        'DEFAULT': '0.5rem',
+        'md': '0.75rem',
+        'lg': '1rem',
+        'xl': '1.5rem',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Noto Kufi Arabic"', 'sans-serif'],
+        'body': ['"Noto Kufi Arabic"', 'sans-serif'],
+        'label': ['"Noto Kufi Arabic"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-xl': ['32px', { lineHeight: '42px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '34px', fontWeight: '700' }],
+        'headline-lg-mobile': ['20px', { lineHeight: '28px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'celebration': '400ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'celebration': 'cubic-bezier(0.23,1,0.32,1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body max-w-full overflow-x-hidden">
+  <div class="min-h-[884px] w-full max-w-full overflow-x-hidden bg-surface flex flex-col justify-between p-md gap-md" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <div class="flex flex-col gap-md">
+      <!-- Top Game HUD -->
+      <header class="flex items-center justify-between gap-sm">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="رجوع" class="w-11 h-11 rounded-lg bg-surface-container text-on-surface border-2 border-b-4 border-outline inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined">arrow_forward</span>
+        </button>
+
+        <span data-design-text-token="label-lg" class="px-md py-xs rounded-full bg-surface-container text-on-surface border-2 border-outline font-headline text-label-lg">إعدادات الديوان</span>
+
+        <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="min-h-11 px-md py-sm rounded-full bg-secondary-container text-on-secondary-container border-2 border-b-4 border-on-secondary-container inline-flex items-center gap-xs shrink-0">
+          <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">monetization_on</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm tabular-nums">45</span>
+        </button>
+      </header>
+
+      <!-- Labeeb Sitting on the Diwan Lantern Rail (Illuminated Parchment Crest) -->
+      <section class="rounded-xl bg-board text-on-board border-2 border-b-4 border-board-border p-md flex items-center justify-between gap-md">
+        <div class="flex items-center gap-md">
+          <img src="images/image_1.png" alt="لبيب على رف الفانوس" class="w-16 h-16 rounded-full border-2 border-board-border object-cover shrink-0">
+          <div class="flex flex-col gap-xs">
+            <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-board">ديوان لبيب</h1>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-primary">أمين الألغاز · 180 مرحلة</span>
+          </div>
+        </div>
+        <div class="w-11 h-11 rounded-full bg-secondary-container text-on-secondary-container border-2 border-on-secondary-container flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">wb_incandescent</span>
+        </div>
+      </section>
+
+      <!-- Gameplay & Appearance Group -->
+      <section class="flex flex-col gap-sm">
+        <h2 data-design-text-token="label-lg" class="font-headline text-label-lg text-secondary-container">التجربة والمظهر</h2>
+
+        <div class="rounded-xl bg-surface-container border-2 border-b-4 border-outline-variant divide-y divide-outline-variant">
+          <!-- Sound / SFX Toggle -->
+          <div class="p-md flex items-center justify-between gap-sm">
+            <div class="flex items-center gap-sm">
+              <div class="w-10 h-10 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined">volume_up</span>
+              </div>
+              <span data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">المؤثرات الصوتية</span>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-label="تبديل المؤثرات الصوتية" class="w-14 h-8 rounded-full bg-primary border-2 border-on-primary-container p-xs flex items-center justify-start">
+              <span class="w-5 h-5 rounded-full bg-on-primary"></span>
+            </button>
+          </div>
+
+          <!-- Theme Polarity Switcher -->
+          <div class="p-md flex flex-col gap-sm">
+            <div class="flex items-center gap-sm">
+              <div class="w-10 h-10 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined">palette</span>
+              </div>
+              <span data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">مظهر الديوان</span>
+            </div>
+            <div class="grid grid-cols-2 gap-sm">
+              <button type="button" class="min-h-11 px-sm py-xs rounded-lg bg-board text-on-board border-2 border-b-4 border-board-border inline-flex items-center justify-center gap-xs">
+                <span class="material-symbols-outlined text-label-lg">light_mode</span>
+                <span data-design-text-token="label-sm" class="font-headline text-label-sm">الرقعة الفاتحة</span>
+              </button>
+              <button type="button" class="min-h-11 px-sm py-xs rounded-lg bg-surface-container-high text-on-surface border-2 border-b-4 border-outline inline-flex items-center justify-center gap-xs">
+                <span class="material-symbols-outlined text-label-lg">dark_mode</span>
+                <span data-design-text-token="label-sm" class="font-headline text-label-sm">الديوان الداكن</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- RTL Language Note -->
+          <div class="p-md flex items-center justify-between gap-sm">
+            <div class="flex items-center gap-sm">
+              <div class="w-10 h-10 rounded-lg bg-surface-container-high text-on-surface-variant flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined">translate</span>
+              </div>
+              <span data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">اتجاه الواجهة</span>
+            </div>
+            <span data-design-text-token="label-sm" class="px-md py-xs rounded-full bg-primary-container text-on-primary-container font-headline text-label-sm">العربية (RTL)</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Support & Privacy Group -->
+      <section class="flex flex-col gap-sm">
+        <h2 data-design-text-token="label-lg" class="font-headline text-label-lg text-secondary-container">الخصوصية والدعم</h2>
+
+        <div class="rounded-xl bg-surface-container border-2 border-b-4 border-outline-variant divide-y divide-outline-variant">
+          <button type="button" class="w-full p-md flex items-center justify-between gap-sm text-right">
+            <div class="flex items-center gap-sm">
+              <div class="w-10 h-10 rounded-lg bg-surface-container-high text-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined">shield</span>
+              </div>
+              <span data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">سياسة الخصوصية</span>
+            </div>
+            <span class="material-symbols-outlined text-on-surface-variant">open_in_new</span>
+          </button>
+
+          <button type="button" class="w-full p-md flex items-center justify-between gap-sm text-right">
+            <div class="flex items-center gap-sm">
+              <div class="w-10 h-10 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <span data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">قيّم لبيب على المتجر</span>
+            </div>
+            <span class="material-symbols-outlined text-on-surface-variant">chevron_left</span>
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <!-- Package & Build Footer -->
+    <footer class="pt-md flex flex-col items-center text-center gap-xs">
+      <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Egyphs Entertainment</span>
+      <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant tabular-nums" dir="ltr">com.mohammadallam.algzfmthl · v2.0 (SDK 36)</span>
+    </footer>
+  </div>
+
+
+</body></html>

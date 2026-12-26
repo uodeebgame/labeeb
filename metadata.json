@@ -1,0 +1,6 @@
+{
+  "name": "لبيب: ألغاز وأمثال",
+  "description": "العب مع لبيب وحل 180 لغز ومثل عربي و6 ألعاب عربية تفاعلية بدون إنترنت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

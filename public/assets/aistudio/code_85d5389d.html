@@ -1,0 +1,562 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brand Identity — لبيب: ألغاز وأمثال (Tactile 2.5D Arab Diwan)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&amp;family=Noto+Sans+Arabic:wght@400;600;700&amp;family=Roboto:wght@500;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --parchment: #f7f9ff;
+      --parchment-low: #eef4fe;
+      --parchment-card: #ffffff;
+      --diwan-dark: #14181f;
+      --diwan-surface: #1f2731;
+      --ink: #161c23;
+      --ink-muted: #3d4947;
+      --teal: #00685f;
+      --teal-bright: #008378;
+      --teal-deep: #003a34;
+      --gold: #fea619;
+      --gold-deep: #855300;
+      --gold-ink: #3d2400;
+      --crimson: #b3261e;
+      --crimson-bright: #e02928;
+      --crimson-deep: #7f1711;
+      --success: #16a34a;
+      --outline: #bcc9c6;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Noto Kufi Arabic', 'Noto Sans Arabic', 'Roboto', sans-serif;
+      background-color: var(--parchment);
+      background-image:
+        radial-gradient(circle at 20px 20px, rgba(0, 104, 95, 0.045) 2px, transparent 0),
+        radial-gradient(circle at 0 0, rgba(254, 166, 25, 0.05) 1.5px, transparent 0);
+      background-size: 40px 40px;
+      color: var(--ink);
+      width: 960px;
+      padding: 32px;
+      line-height: 1.5;
+    }
+
+    .board { display: flex; flex-direction: column; gap: 24px; }
+
+    /* Diwan Ornamented Frame */
+    .diwan-card {
+      position: relative;
+      background: var(--parchment-card);
+      border: 2px solid var(--ink);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 5px 0 var(--ink);
+    }
+
+    .diwan-card::before,
+    .diwan-card::after {
+      content: "✦";
+      position: absolute;
+      top: 10px;
+      font-size: 13px;
+      color: var(--gold-deep);
+      opacity: 0.7;
+    }
+    .diwan-card::before { right: 14px; }
+    .diwan-card::after { left: 14px; }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+      border-bottom: 2px dashed var(--outline);
+    }
+
+    .section-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--teal);
+    }
+
+    .section-tag {
+      font-family: 'Roboto', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+      background: #fff4db;
+      border: 1.5px solid var(--gold);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    /* 1. Hero Wordmark & Mascot Lockup */
+    .hero-diwan {
+      background: linear-gradient(135deg, var(--diwan-dark) 0%, #0d3a36 55%, var(--teal) 100%);
+      color: #ffffff;
+      border: 2.5px solid var(--ink);
+      border-radius: 24px;
+      padding: 28px 32px;
+      box-shadow: 0 6px 0 var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-lattice {
+      position: absolute;
+      inset: 0;
+      background-image: repeating-linear-gradient(45deg, rgba(254, 166, 25, 0.06) 0, rgba(254, 166, 25, 0.06) 1px, transparent 1px, transparent 18px),
+                        repeating-linear-gradient(-45deg, rgba(254, 166, 25, 0.06) 0, rgba(254, 166, 25, 0.06) 1px, transparent 1px, transparent 18px);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .mascot-frame {
+      width: 120px;
+      height: 120px;
+      border-radius: 24px;
+      border: 3px solid var(--gold);
+      box-shadow: 0 5px 0 var(--gold-deep);
+      object-fit: cover;
+      flex-shrink: 0;
+      background: var(--teal);
+    }
+
+    .labeeb-en-badge {
+      display: inline-block;
+      font-family: 'Roboto', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      background: var(--gold);
+      color: var(--gold-ink);
+      border: 1.5px solid var(--ink);
+      padding: 3px 12px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .hero-content h1 {
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1.2;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .hero-content p {
+      font-family: 'Noto Sans Arabic', sans-serif;
+      font-size: 14px;
+      color: #d6f5ef;
+      max-width: 450px;
+    }
+
+    .hero-archivist-card {
+      position: relative;
+      z-index: 1;
+      background: rgba(20, 24, 31, 0.85);
+      border: 2px solid var(--gold);
+      border-radius: 16px;
+      padding: 14px 18px;
+      min-width: 220px;
+      direction: ltr;
+      text-align: left;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    .hero-archivist-card .k { font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold); font-weight: 700; }
+    .hero-archivist-card .v { font-size: 13px; font-weight: 600; color: #ffffff; margin-bottom: 8px; }
+    .hero-archivist-card .v:last-child { margin-bottom: 0; }
+
+    /* 2. Color Swatches */
+    .swatch-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+    .swatch {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid var(--ink);
+      box-shadow: 0 3px 0 var(--ink);
+      background: #ffffff;
+    }
+    .swatch-fill {
+      height: 62px;
+      padding: 8px;
+      display: flex;
+      align-items: flex-end;
+      font-family: 'Roboto', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .swatch-meta { padding: 8px 10px; }
+    .swatch-name { font-size: 12px; font-weight: 800; color: var(--ink); }
+    .swatch-use { font-size: 10.5px; color: var(--ink-muted); margin-top: 2px; line-height: 1.35; }
+
+    /* 3. Typography */
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .type-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--parchment-low);
+      border: 1.5px solid var(--outline);
+      margin-bottom: 10px;
+    }
+    .type-item:last-child { margin-bottom: 0; }
+    .type-spec { font-family: 'Roboto', sans-serif; font-size: 11.5px; color: var(--ink-muted); direction: ltr; text-align: left; }
+
+    /* 4. 5-State Motion Strip */
+    .motion-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+    .motion-frame {
+      background: var(--parchment-low);
+      border: 2px solid var(--ink);
+      border-radius: 14px;
+      padding: 12px 10px;
+      text-align: center;
+      box-shadow: 0 3px 0 var(--outline);
+    }
+    .motion-frame.streak { background: #fff7e2; border-color: var(--gold-deep); box-shadow: 0 3px 0 var(--gold-deep); }
+    .motion-id {
+      display: inline-block;
+      font-family: 'Roboto', sans-serif;
+      font-size: 10.5px;
+      font-weight: 700;
+      background: var(--diwan-dark);
+      color: #ffffff;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .motion-frame.streak .motion-id { background: var(--gold); color: var(--gold-ink); }
+    .motion-frame h4 { font-size: 13px; font-weight: 800; margin-bottom: 4px; color: var(--ink); }
+    .motion-frame p { font-size: 11px; color: var(--ink-muted); line-height: 1.4; }
+
+    /* 5. Tactile Component Kit */
+    .kit-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 18px; }
+    .kit-stage {
+      background: var(--parchment-low);
+      border: 2px solid var(--ink);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: inset 0 3px 6px rgba(22, 28, 35, 0.12);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .kit-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+
+    .cta-25d {
+      font-family: 'Noto Kufi Arabic', sans-serif;
+      font-size: 14px;
+      font-weight: 800;
+      padding: 10px 20px;
+      border-radius: 14px;
+      background: var(--teal);
+      color: #ffffff;
+      border: 2px solid var(--ink);
+      box-shadow: 0 4px 0 var(--ink);
+    }
+
+    .wax-pill {
+      font-family: 'Noto Kufi Arabic', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--gold-ink);
+      border: 2px solid var(--ink);
+      box-shadow: 0 3px 0 var(--ink);
+    }
+
+    .wax-pill.crimson {
+      background: var(--crimson);
+      color: #ffffff;
+    }
+
+    .echo-slots {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .echo-word { display: flex; gap: 4px; }
+    .echo-gap { width: 12px; font-weight: 800; color: var(--gold-deep); text-align: center; }
+    .tile-slot {
+      width: 34px;
+      height: 38px;
+      border-radius: 10px;
+      background: #ffffff;
+      border: 2px solid var(--ink);
+      box-shadow: 0 3px 0 var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 15px;
+      color: var(--teal);
+    }
+
+    .hikma-scroll {
+      background: #fffaf0;
+      border: 2px solid var(--gold-deep);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 4px 0 var(--gold-deep);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 8px;
+    }
+    .hikma-scroll h4 { font-size: 15px; font-weight: 800; color: var(--gold-deep); }
+    .hikma-scroll p { font-family: 'Noto Sans Arabic', sans-serif; font-size: 13px; color: var(--ink); line-height: 1.55; }
+
+    /* 6. Storefront Deliverables Preview */
+    .store-grid { display: grid; grid-template-columns: 220px 1fr; gap: 20px; align-items: center; }
+    .store-box {
+      background: var(--diwan-dark);
+      border: 2px solid var(--ink);
+      border-radius: 16px;
+      padding: 12px;
+      color: #ffffff;
+      text-align: center;
+    }
+    .store-box img.icon-preview {
+      width: 156px;
+      height: 156px;
+      border-radius: 28px;
+      border: 2px solid var(--gold);
+      object-fit: cover;
+      margin: 0 auto 8px;
+      display: block;
+    }
+    .store-box img.feature-preview {
+      width: 100%;
+      height: 176px;
+      border-radius: 12px;
+      border: 2px solid var(--gold);
+      object-fit: cover;
+      margin-bottom: 8px;
+      display: block;
+    }
+    .store-caption {
+      font-family: 'Roboto', sans-serif;
+      font-size: 11px;
+      color: #d6f5ef;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="board">
+    <!-- 1. Hero Wordmark & Mascot Lockup -->
+    <section class="hero-diwan">
+      <div class="hero-lattice"></div>
+      <div class="hero-content">
+        <img src="images/image_1.png" alt="لبيب أمين الديوان" class="mascot-frame">
+        <div>
+          <span class="labeeb-en-badge">LABEEB · ARABIC RIDDLES</span>
+          <h1>لبيب: ألغاز وأمثال</h1>
+          <p><strong>أمين الديوان وحكيم الأمثال:</strong> بومة الديوان بنظارة نحاسية ذهبية وياقة تيل مطرّزة، يحفظ ١٨٠ مثلاً ولغزاً عربياً بأسلوب 2.5D ملموس.</p>
+        </div>
+      </div>
+      <div class="hero-archivist-card">
+        <div class="k">Studio &amp; Package</div>
+        <div class="v">Egyphs · com.mohammadallam.algzfmthl</div>
+        <div class="k">Aesthetic System</div>
+        <div class="v">Tactile 2.5D Arab Diwan (RTL)</div>
+        <div class="k">Target Platform</div>
+        <div class="v">Android 16 (targetSdk 36)</div>
+      </div>
+    </section>
+
+    <!-- 2. Color Swatches & Mode Tokens -->
+    <section class="diwan-card">
+      <div class="section-head">
+        <span class="section-title">٢. لوحة الألوان ورموز الأنماط (Color Swatches &amp; Mode Tokens)</span>
+        <span class="section-tag">WCAG AA · Mode Color Coding</span>
+      </div>
+      <div class="swatch-grid">
+        <div class="swatch">
+          <div class="swatch-fill" style="background:#00685f;color:#ffffff;">#00685F</div>
+          <div class="swatch-meta">
+            <div class="swatch-name">تيل الديوان</div>
+            <div class="swatch-use">أزرار اللعب · أكمل المثل</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-fill" style="background:#fea619;color:#3d2400;">#FEA619</div>
+          <div class="swatch-meta">
+            <div class="swatch-name">نحاس ذهبي</div>
+            <div class="swatch-use">نظارة لبيب · ما المرادف؟</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-fill" style="background:#b3261e;color:#ffffff;">#B3261E</div>
+          <div class="swatch-meta">
+            <div class="swatch-name">قرمزي الختم</div>
+            <div class="swatch-use">ما المقابل؟ · تنبيه الخطأ</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-fill" style="background:#16a34a;color:#ffffff;">#16A34A</div>
+          <div class="swatch-meta">
+            <div class="swatch-name">أخضر الفوز</div>
+            <div class="swatch-use">إجابة صحيحة · الاختيار</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-fill" style="background:#f7f9ff;color:#161c23;border-bottom:1.5px solid #bcc9c6;">#F7F9FF</div>
+          <div class="swatch-meta">
+            <div class="swatch-name">رقّ فاتح</div>
+            <div class="swatch-use">خلفية النهار والبطاقات</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-fill" style="background:#14181f;color:#e8edf3;">#14181F</div>
+          <div class="swatch-meta">
+            <div class="swatch-name">ديوان ليلي</div>
+            <div class="swatch-use">الوضع الليلي والحدود</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Typography Specimen -->
+    <section class="diwan-card">
+      <div class="section-head">
+        <span class="section-title">٣. نظام الخطوط (Typography Specimen)</span>
+        <span class="section-tag">Noto Kufi + Sans Arabic + Roboto</span>
+      </div>
+      <div class="grid-2">
+        <div>
+          <div class="type-item">
+            <span style="font-size:24px;font-weight:800;">أكمل المثل الشعبي</span>
+            <span class="type-spec">Kufi 800 · 24–32sp</span>
+          </div>
+          <div class="type-item">
+            <span style="font-family:&#39;Noto Sans Arabic&#39;,sans-serif;font-size:15px;font-weight:400;">اكتشف معنى المثل واكسب مكافأة لبيب</span>
+            <span class="type-spec">Sans Arabic 400 · 16sp</span>
+          </div>
+        </div>
+        <div>
+          <div class="type-item">
+            <span style="font-family:&#39;Roboto&#39;,sans-serif;font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;">١٨٠ / ٤٥ / +١٥</span>
+            <span class="type-spec">Arabic Tabular · Counters</span>
+          </div>
+          <div class="type-item">
+            <span style="font-family:&#39;Roboto&#39;,sans-serif;font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;">180 / 45 / +15</span>
+            <span class="type-spec">Roboto Tabular-Nums</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Labeeb 5-State Motion Strip -->
+    <section class="diwan-card">
+      <div class="section-head">
+        <span class="section-title">٤. شريط حركة لبيب (Labeeb 5-State Motion Strip)</span>
+        <span class="section-tag">Reactive Animation Choreography</span>
+      </div>
+      <div class="motion-strip">
+        <div class="motion-frame">
+          <span class="motion-id">labeeb_idle</span>
+          <h4>تنفّس ورمشة</h4>
+          <p>حركة تنفّس هادئة (2s loop) بجانب بطاقة اللغز.</p>
+        </div>
+        <div class="motion-frame streak">
+          <span class="motion-id">labeeb_hint</span>
+          <h4>تعديل النظارة</h4>
+          <p>نقرة على النظارة مع بريق ذهبي (300ms) للتلميح.</p>
+        </div>
+        <div class="motion-frame">
+          <span class="motion-id">labeeb_win</span>
+          <h4>رفرفة واحتفال</h4>
+          <p>قفزة فرح مع قصاصات ورقية (400ms) عند الفوز.</p>
+        </div>
+        <div class="motion-frame">
+          <span class="motion-id">labeeb_retry</span>
+          <h4>إمالة تشجيعية</h4>
+          <p>اهتزاز خفيف (200ms) مع رسالة: &#34;قرّبت، جرّب تاني&#34;.</p>
+        </div>
+        <div class="motion-frame streak">
+          <span class="motion-id">labeeb_streak</span>
+          <h4>هالة السلسلة</h4>
+          <p>هالة ذهبية بعد 3 إجابات متتالية (+5 عملات).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Tactile Component Kit -->
+    <section class="diwan-card">
+      <div class="section-head">
+        <span class="section-title">٥. مكوّنات الديوان الملموسة (Tactile Component Kit)</span>
+        <span class="section-tag">4dp Bevel · Wax Seals · Echo Slots</span>
+      </div>
+      <div class="kit-grid">
+        <div class="kit-stage">
+          <div class="kit-row">
+            <button type="button" class="cta-25d">المستوى التالي</button>
+            <span class="wax-pill">همسة لبيب · ١٥</span>
+            <span class="wax-pill">مسح الخطأ · ١٥</span>
+            <span class="wax-pill crimson">حل لبيب · ٣٠</span>
+          </div>
+          <div class="kit-row">
+            <span style="font-size:12px;font-weight:700;color:var(--ink-muted);">إجابة مزدوجة (على على):</span>
+            <div class="echo-slots">
+              <div class="echo-word">
+                <span class="tile-slot">ع</span>
+                <span class="tile-slot">ل</span>
+                <span class="tile-slot">ى</span>
+              </div>
+              <span class="echo-gap">·</span>
+              <div class="echo-word">
+                <span class="tile-slot">ع</span>
+                <span class="tile-slot">ل</span>
+                <span class="tile-slot">ى</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hikma-scroll">
+          <h4>📜 حكمة لبيب</h4>
+          <p>بطاقة الرقّ الثقافية بعد كل مثل: تشرح معنى المثل في سطر واحد لتعزيز المتعة والمشاركة العائلية.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Storefront Deliverables Preview -->
+    <section class="diwan-card">
+      <div class="section-head">
+        <span class="section-title">٦. معاينة أصول متجر جوجل بلاي (Storefront Deliverables)</span>
+        <span class="section-tag">512×512 Icon · 1024×500 Feature</span>
+      </div>
+      <div class="store-grid">
+        <div class="store-box">
+          <img src="images/image_1.png" alt="512x512 App Icon" class="icon-preview">
+          <div class="store-caption">512×512 App Icon (Text-Free)</div>
+        </div>
+        <div class="store-box">
+          <img src="images/image_2.png" alt="1024x500 Feature Graphic" class="feature-preview">
+          <div class="store-caption">1024×500 Feature Graphic — Diwan Lantern Scene</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+
+</body></html>

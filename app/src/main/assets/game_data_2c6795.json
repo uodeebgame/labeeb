@@ -1,0 +1,1551 @@
+{
+  "game": {
+    "digits": "1234567890",
+    "alphabet": "أاآبتثجحخدذرزسشصضطظعغفقكلمنهويئىؤةء",
+    "initialCoins": 60,
+    "rewardCoins": 15,
+    "tilesInRow": 5,
+    "givenLetters": 18,
+    "adsLevels": [
+      2,
+      5,
+      7
+    ],
+    "hints": [
+      {
+        "hintPrice": 15,
+        "hintName": "Expose a Letter"
+      },
+      {
+        "hintPrice": 15,
+        "hintName": "Remove Letters"
+      },
+      {
+        "hintPrice": 30,
+        "hintName": "Solve the Question"
+      }
+    ],
+    "shop": {
+      "freeCoinsShareSocial": 10,
+      "freeCoinsWatchVideo": 30,
+      "freeCoinsIntervalMinutes": 2880,
+      "freeCoinsSurvey": 10,
+      "offers": [
+        100,
+        250,
+        750,
+        200,
+        500
+      ],
+      "freeCoinsShareSocialIntervalMinutes": 2880,
+      "offerCoinsMultiplier": 10,
+      "freeCoinsAmount": 15
+    },
+    "hintCostExpose": 12,
+    "hintCostRemove": 15,
+    "hintCostSolve": 30
+  },
+  "levels": [
+    {
+      "id": 1,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "الجنب",
+      "options": [],
+      "image": "smdeosfanftbnkbfrrsrtndnbdkscbsd"
+    },
+    {
+      "id": 2,
+      "type": "opposite",
+      "question": "ما المقابل",
+      "answer": "النوم",
+      "options": [],
+      "image": "looommeslmrnnetnbtnpltkpdfqldmlr"
+    },
+    {
+      "id": 3,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "عرقوبه",
+      "options": [],
+      "image": "mmlqbmprblnfnbmmrecpctdfdroaatds"
+    },
+    {
+      "id": 4,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "الحنة",
+      "options": [],
+      "image": "sfrrdsopncmbndfkaboecoksdpptnoqn"
+    },
+    {
+      "id": 5,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "سيدى",
+      "options": [],
+      "image": "radqetptndopncqprkprmdpdtdksppnn"
+    },
+    {
+      "id": 6,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "اطعم",
+      "options": [],
+      "image": "erlnbamannptnqdfaprosepantbesrqn"
+    },
+    {
+      "id": 7,
+      "type": "opposite",
+      "question": "ما المقابل",
+      "answer": "النقص",
+      "options": [],
+      "image": "pabdcqnecloknplqstoekaqofotepqrm"
+    },
+    {
+      "id": 8,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "غدار",
+      "options": [],
+      "image": "nknfqekdplponaboblcdclolleekqmpm"
+    },
+    {
+      "id": 9,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "البعيد",
+      "options": [],
+      "image": "pqdenbdfmfsnnoklamltqlrntndfkpdf"
+    },
+    {
+      "id": 10,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "ظلم",
+      "options": [],
+      "image": "ecaoknqokprfnrpaarenbbdmpksbatot"
+    },
+    {
+      "id": 11,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "دخلك",
+      "options": [],
+      "image": "letonalslrocntnsbstsekacqlamkdme"
+    },
+    {
+      "id": 12,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "خرمت",
+      "options": [],
+      "image": "barrkcmknqmdnotebttqdqqcafnnmbsn"
+    },
+    {
+      "id": 13,
+      "type": "choose_3",
+      "question": "اختر من أ - ب - ج",
+      "answer": "أ",
+      "options": [
+        "أ",
+        "ب",
+        "ج"
+      ],
+      "image": "qmeeqetsocofntqtramnbpnobqtekbqk"
+    },
+    {
+      "id": 14,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "لسانى",
+      "options": [],
+      "image": "kmnnoslrbrpknldrsreptpddrmdlqaob"
+    },
+    {
+      "id": 15,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "فى",
+      "options": [],
+      "image": "remkqtcccrncnnndsatflkpqebfcatdk"
+    },
+    {
+      "id": 16,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "اللى",
+      "options": [],
+      "image": "pdmaqesnqmponnmqrnbecfpmlmdrtape"
+    },
+    {
+      "id": 17,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "وارمينى",
+      "options": [],
+      "image": "bfsambrarsanndkcsrleqdqbonrmdnnt"
+    },
+    {
+      "id": 18,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "بغض",
+      "options": [],
+      "image": "kkkdtscaanplnebsbacenaelkaaaqell"
+    },
+    {
+      "id": 19,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "لأ",
+      "options": [],
+      "image": "cbndtfdrpafbntaqadpassdtdqkptbtm"
+    },
+    {
+      "id": 20,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "رأسه",
+      "options": [],
+      "image": "nomarqorbnlpnanbbttfrdrekmdaseec"
+    },
+    {
+      "id": 21,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "أعمل",
+      "options": [],
+      "image": "otcpdlspatprnkfkaqddpqcomnkalcmo"
+    },
+    {
+      "id": 22,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "أصبحت",
+      "options": [],
+      "image": "cndsamfsllbbnllasaofktkeapkoasmp"
+    },
+    {
+      "id": 23,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "الدار",
+      "options": [],
+      "image": "trcflclmrdqpnctkbfcsokdkkpbktlbc"
+    },
+    {
+      "id": 24,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "خد",
+      "options": [],
+      "image": "tdqctlffrdpcneblbneabnbdepetssdo"
+    },
+    {
+      "id": 25,
+      "type": "choose_3",
+      "question": "اختر من أ - ب - ج",
+      "answer": "ب",
+      "options": [
+        "أ",
+        "ب",
+        "ج"
+      ],
+      "image": "pssnptokflfnnobsrcqmbcddotklentr"
+    },
+    {
+      "id": 26,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "يعلم",
+      "options": [],
+      "image": "aqcanlsrrddnnfsrrrmkcbbfbntbmkop"
+    },
+    {
+      "id": 27,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "رجاء",
+      "options": [],
+      "image": "pnmkadboasrsnbbssnpmaeqtprpmeeoe"
+    },
+    {
+      "id": 28,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "أحمق",
+      "options": [],
+      "image": "cddllflokaqfnkpnatnqlmddodseerpb"
+    },
+    {
+      "id": 29,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "جار",
+      "options": [],
+      "image": "rterardclkqfncrnbnnfnacmckqtkdfa"
+    },
+    {
+      "id": 30,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "الأسود",
+      "options": [],
+      "image": "qplsmfprnefkntcksembncctbscdkkao"
+    },
+    {
+      "id": 31,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "لحاف",
+      "options": [],
+      "image": "lppnfaabfsrcnoltbqmpknktopeclcbt"
+    },
+    {
+      "id": 32,
+      "type": "choose_3",
+      "question": "اختر من أ - ب - ج",
+      "answer": "ب",
+      "options": [
+        "أ",
+        "ب",
+        "ج"
+      ],
+      "image": "fnddaedpdndcnndaskqbtemkpktqktqb"
+    },
+    {
+      "id": 33,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "صاحب",
+      "options": [],
+      "image": "bsecqmspbobanqqdackllasttcttcpfl"
+    },
+    {
+      "id": 34,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "نماء",
+      "options": [],
+      "image": "rbqenortcamnncqfabqkpnnqtrabekco"
+    },
+    {
+      "id": 35,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "يا",
+      "options": [],
+      "image": "fdklfomdonmenstlsokbpatfsnloqonb"
+    },
+    {
+      "id": 36,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "ثرى",
+      "options": [],
+      "image": "rfonktnoedtpnsafrkoskkeckbfeddld"
+    },
+    {
+      "id": 37,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "عطشان",
+      "options": [],
+      "image": "pbnlrrpoqlrennfrskkketrrlrenrosm"
+    },
+    {
+      "id": 38,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "قنوط",
+      "options": [],
+      "image": "naaosrbncstlntqbbnqclddasbarnlld"
+    },
+    {
+      "id": 39,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "العنقود",
+      "options": [],
+      "image": "ddebbcbqrboqnodcsdlmaemclqcnkfet"
+    },
+    {
+      "id": 40,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "البطون",
+      "options": [],
+      "image": "dpbalflknppanmstredoqsladaqnmedp"
+    },
+    {
+      "id": 41,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "على",
+      "options": [],
+      "image": "clblcnpoeccknktdbodanebmtpkdobbl"
+    },
+    {
+      "id": 42,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "دخل",
+      "options": [],
+      "image": "caaffnncqptbnbcbsrsqbrmqppfkmcbo"
+    },
+    {
+      "id": 43,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "بات",
+      "options": [],
+      "image": "sftmkafdqslnncetackdsqqnleksodtl"
+    },
+    {
+      "id": 44,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "بوجود",
+      "options": [],
+      "image": "kpcmrlkbddemnseasdnonrabmkltopae"
+    },
+    {
+      "id": 45,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "كآبة",
+      "options": [],
+      "image": "stknnnsobpeqnfeqroodknoqtpommqpc"
+    },
+    {
+      "id": 46,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "فى",
+      "options": [],
+      "image": "ppsmdsplmbdmndscsfccodekcrpqkckt"
+    },
+    {
+      "id": 47,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "ما",
+      "options": [],
+      "image": "lkprtkedptpsnklkbteaeenobttfmosf"
+    },
+    {
+      "id": 48,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "القرع",
+      "options": [],
+      "image": "nsambqcrpnqensadrqnnrslolnnsrakb"
+    },
+    {
+      "id": 49,
+      "type": "choose_3",
+      "question": "اختر من أ - ب - ج",
+      "answer": "أ",
+      "options": [
+        "أ",
+        "ب",
+        "ج"
+      ],
+      "image": "dkmdkbqftkbbnprnsracesdlrqectbdc"
+    },
+    {
+      "id": 50,
+      "type": "choose_3",
+      "question": "اختر من أ - ب - ج",
+      "answer": "أ",
+      "options": [
+        "أ",
+        "ب",
+        "ج"
+      ],
+      "image": "aoqkqbkkcebsnodlafsqfnanqtncpnmc"
+    },
+    {
+      "id": 51,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "تدور",
+      "options": [],
+      "image": "psrtetqadpfbnmbebcopkokomfeonmdf"
+    },
+    {
+      "id": 52,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "على على",
+      "options": [],
+      "image": "qtskakpapqdmnaqlspdqoaernemacmkb"
+    },
+    {
+      "id": 53,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "كل",
+      "options": [],
+      "image": "rdpsbnmpkqofnbqqseqfefrpedoqklrp"
+    },
+    {
+      "id": 54,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "الواردين",
+      "options": [],
+      "image": "lsqrfbkabmnanmskbnlnmcsbdtneqopq"
+    },
+    {
+      "id": 55,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "اللى",
+      "options": [],
+      "image": "nernmdlectdtnmkksbrfkoqmnspaacps"
+    },
+    {
+      "id": 56,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "في في",
+      "options": [],
+      "image": "qtmcdrepbpqknkrpbcapltknkoqdsfof"
+    },
+    {
+      "id": 57,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "لحد",
+      "options": [],
+      "image": "nktcckfcfkrdnnemrofoarkemcnmsbme"
+    },
+    {
+      "id": 58,
+      "type": "opposite",
+      "question": "ما المقابل",
+      "answer": "البارد",
+      "options": [],
+      "image": "qdlnlatependnlcdsscpmktsmekokbet"
+    },
+    {
+      "id": 59,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "مودة",
+      "options": [],
+      "image": "dadkclmdatcpntdcbfnmresmaftlefdq"
+    },
+    {
+      "id": 60,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "بناتى",
+      "options": [],
+      "image": "onkrornefdrdnfnrbmrcbnmtfodcosna"
+    },
+    {
+      "id": 61,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "فى",
+      "options": [],
+      "image": "tesqobarmeoqnnrrasnnsefqnlslcnsl"
+    },
+    {
+      "id": 62,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "يعمل",
+      "options": [],
+      "image": "ctsstolmcrnkndocsopkarrfasdqcqto"
+    },
+    {
+      "id": 63,
+      "type": "opposite",
+      "question": "ما المقابل",
+      "answer": "الضعف",
+      "options": [],
+      "image": "teqqrklefmamnmndrqtpsntnpfskooqr"
+    },
+    {
+      "id": 64,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "قلبى",
+      "options": [],
+      "image": "recedbpddrtrnlslbrtktaqddkbkpoab"
+    },
+    {
+      "id": 65,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "يدور",
+      "options": [],
+      "image": "cmnbenqqpkrcnllmrrmkonfefqkqmqmq"
+    },
+    {
+      "id": 66,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "ما ما",
+      "options": [],
+      "image": "sacrloafsqrondbqbtmntmlofctloqoc"
+    },
+    {
+      "id": 67,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "داهية",
+      "options": [],
+      "image": "qqemkcepbtdbnsmnadcaepqmbdopteps"
+    },
+    {
+      "id": 68,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "النهار",
+      "options": [],
+      "image": "abnesfblantkndlaafbftmnteoeldckm"
+    },
+    {
+      "id": 69,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "أين",
+      "options": [],
+      "image": "qfedletlkqannartsmrndsttbkdtrkrr"
+    },
+    {
+      "id": 70,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "سهل",
+      "options": [],
+      "image": "qoaotbkfocksnnbeskcmklncpcefpkpb"
+    },
+    {
+      "id": 71,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "ما",
+      "options": [],
+      "image": "eoaodfcafmfonbopbebebftrfefmscep"
+    },
+    {
+      "id": 72,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "أقرع",
+      "options": [],
+      "image": "pramsrnlsqrcnqmebbdqrfrkrftmbboq"
+    },
+    {
+      "id": 73,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "أختها",
+      "options": [],
+      "image": "kqpdtqrlmcponpffanbcflosceqnnmsc"
+    },
+    {
+      "id": 74,
+      "type": "choose_3",
+      "question": "اختر من أ - ب - ج",
+      "answer": "ج",
+      "options": [
+        "أ",
+        "ب",
+        "ج"
+      ],
+      "image": "elknaasrcotqnkakalcqkqdsfdtretfb"
+    },
+    {
+      "id": 75,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "الهم",
+      "options": [],
+      "image": "fdrsraonqadonmmtanfbclldafapancc"
+    },
+    {
+      "id": 76,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "حلاوة",
+      "options": [],
+      "image": "tbeqookdnpcrnkqmbemmdrnaptfoesle"
+    },
+    {
+      "id": 77,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "ويجرى",
+      "options": [],
+      "image": "scpsknrbcbqmnpllsrconokmselerabe"
+    },
+    {
+      "id": 78,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "فى",
+      "options": [],
+      "image": "nbttekakkaednmqlsslmesnmdmedkpam"
+    },
+    {
+      "id": 79,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "الولد الولد",
+      "options": [],
+      "image": "apqqmlrtnqfknbkaafmdbpbcbarmopkn"
+    },
+    {
+      "id": 80,
+      "type": "choose_3",
+      "question": "اختر من أ - ب - ج",
+      "answer": "أ",
+      "options": [
+        "أ",
+        "ب",
+        "ج"
+      ],
+      "image": "rrpearspodpbntdmsperaloakknnooqc"
+    },
+    {
+      "id": 81,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "المربوط",
+      "options": [],
+      "image": "fkslfqrpbafdntdasslsbanpatdalrpk"
+    },
+    {
+      "id": 82,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "حليمة",
+      "options": [],
+      "image": "klsrpdpnfcsqnfcsabpdadpnmknrfsom"
+    },
+    {
+      "id": 83,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "من",
+      "options": [],
+      "image": "cebtsnpkrslknascadtbposteootpkdq"
+    },
+    {
+      "id": 84,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "أشم",
+      "options": [],
+      "image": "qnroenqmaclnnpkmbcdmpdltmmcsopab"
+    },
+    {
+      "id": 85,
+      "type": "choose_3",
+      "question": "اختر من أ - ب - ج",
+      "answer": "أ",
+      "options": [
+        "أ",
+        "ب",
+        "ج"
+      ],
+      "image": "trcbqderttbfncdfsonaeckdoaatmfmt"
+    },
+    {
+      "id": 86,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "فيك",
+      "options": [],
+      "image": "qsddfndodlepnnpmanmmmqbsbdbfdbdn"
+    },
+    {
+      "id": 87,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "اللى",
+      "options": [],
+      "image": "oererfdaksrtnpetbafqretselsrqnla"
+    },
+    {
+      "id": 88,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "تسال",
+      "options": [],
+      "image": "ocotnrmrkflnnnrnbsdtaokakmtctcnf"
+    },
+    {
+      "id": 89,
+      "type": "opposite",
+      "question": "ما المقابل",
+      "answer": "الموت",
+      "options": [],
+      "image": "broqtbqadtesnoomsarrspbotmmebdfd"
+    },
+    {
+      "id": 90,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "الصقر",
+      "options": [],
+      "image": "kdlacdnpsoednklqbfcrpodkakfmpmmp"
+    },
+    {
+      "id": 91,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "اللى",
+      "options": [],
+      "image": "epnekefloaamnsbsskonnkdbfrdkflnf"
+    },
+    {
+      "id": 92,
+      "type": "choose_3",
+      "question": "اختر من أ - ب - ج",
+      "answer": "ج",
+      "options": [
+        "أ",
+        "ب",
+        "ج"
+      ],
+      "image": "qelbrmsffoabntkssndpcltlbdtkcmbo"
+    },
+    {
+      "id": 93,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "واتغطى",
+      "options": [],
+      "image": "rbdfdrmfnbqfnpfdsonleplprfpffneo"
+    },
+    {
+      "id": 94,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "ما",
+      "options": [],
+      "image": "ptposerbmmcbnqqksbqteloradtbrspm"
+    },
+    {
+      "id": 95,
+      "type": "opposite",
+      "question": "ما المقابل",
+      "answer": "العدم",
+      "options": [],
+      "image": "qsknqmesfattnrfosptlsboeleeksobt"
+    },
+    {
+      "id": 96,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "عجبن",
+      "options": [],
+      "image": "reknpbdedtlsnbpbrnnbcooebrbaobse"
+    },
+    {
+      "id": 97,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "عشق",
+      "options": [],
+      "image": "kqnapsmoboetnmlkblraenlbmskafsko"
+    },
+    {
+      "id": 98,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "أول",
+      "options": [],
+      "image": "neopkmafkekenkbqspntdrasqbaqaska"
+    },
+    {
+      "id": 99,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "صباح",
+      "options": [],
+      "image": "poaseacblebrntfqbccdooclqmndkdlo"
+    },
+    {
+      "id": 100,
+      "type": "opposite",
+      "question": "ما المقابل",
+      "answer": "اللين",
+      "options": [],
+      "image": "sladstnldrrknmkaasafscmtbnfkmceq"
+    },
+    {
+      "id": 101,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "خبيث",
+      "options": [],
+      "image": "eqefeknkpoaenoqpsbklkfaapsrlsmat"
+    },
+    {
+      "id": 102,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "نصفين",
+      "options": [],
+      "image": "raokbrsesdqlnlclbctrrfdaqnocfcqr"
+    },
+    {
+      "id": 103,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "بخت",
+      "options": [],
+      "image": "kkmrpblrredkneplalbkfsapqcqnknfs"
+    },
+    {
+      "id": 104,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "خرج",
+      "options": [],
+      "image": "mrecdaobeaepnnqcrptllccfasbbptbs"
+    },
+    {
+      "id": 105,
+      "type": "opposite",
+      "question": "ما المقابل",
+      "answer": "التعاسة",
+      "options": [],
+      "image": "oofpqsssmkednoonaokfdecekodlplnr"
+    },
+    {
+      "id": 106,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "الندل",
+      "options": [],
+      "image": "dtkdnfmcpqqsnabnstobpblcaakorlao"
+    },
+    {
+      "id": 107,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "صاحبك",
+      "options": [],
+      "image": "mnrflpfceesnnkblsodprneernrntcae"
+    },
+    {
+      "id": 108,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "ما",
+      "options": [],
+      "image": "sckanfkfrnbtnrbcrrtobelffenckfpo"
+    },
+    {
+      "id": 109,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "أكتر",
+      "options": [],
+      "image": "lnlkpldedbmpnkqfbfenleklrnmqbsmm"
+    },
+    {
+      "id": 110,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "جميل",
+      "options": [],
+      "image": "qnrcnkbsmekannktrdtnofaelacmtepb"
+    },
+    {
+      "id": 111,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "ماتت",
+      "options": [],
+      "image": "knollmddqttanpbkabdfelflnskpksdn"
+    },
+    {
+      "id": 112,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "تسلم",
+      "options": [],
+      "image": "nfndlqdpasmfnfaobqdqffrcptqfernk"
+    },
+    {
+      "id": 113,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "لأمه",
+      "options": [],
+      "image": "fmblsrecqoonnkoabmatntpnpkaspste"
+    },
+    {
+      "id": 114,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "زى",
+      "options": [],
+      "image": "nslrtnkfodfanepascqkeqfqtdsalcst"
+    },
+    {
+      "id": 115,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "هتمطر",
+      "options": [],
+      "image": "aadkdbecestnnnbpsqnsefdenatbtcrr"
+    },
+    {
+      "id": 116,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "تبقى",
+      "options": [],
+      "image": "kepoaokrdpmtnoboskrmsotskclrsqlk"
+    },
+    {
+      "id": 117,
+      "type": "choose_3",
+      "question": "اختر من أ - ب - ج",
+      "answer": "أ",
+      "options": [
+        "أ",
+        "ب",
+        "ج"
+      ],
+      "image": "opkmqcpqqakbnprrasnecclelfmqcfle"
+    },
+    {
+      "id": 118,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "جنبه",
+      "options": [],
+      "image": "llmcbseqcmrsnbqqrrrbkdcmkrflfabb"
+    },
+    {
+      "id": 119,
+      "type": "choose_3",
+      "question": "اختر من أ - ب - ج",
+      "answer": "ب",
+      "options": [
+        "أ",
+        "ب",
+        "ج"
+      ],
+      "image": "fsqcpdfsslqfnpoebkopqaeefklnlbtb"
+    },
+    {
+      "id": 120,
+      "type": "opposite",
+      "question": "ما المقابل",
+      "answer": "البعيد",
+      "options": [],
+      "image": "obembbrttbmmnlqtrqacbnctqtqbeokb"
+    },
+    {
+      "id": 121,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "ابعد",
+      "options": [],
+      "image": "ktnedbbmmcrtneemsedbrlllfodonqpp"
+    },
+    {
+      "id": 122,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "يعوز",
+      "options": [],
+      "image": "snfskobmnlpqnpkesmsmmnedlsqabpee"
+    },
+    {
+      "id": 123,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "ضخم",
+      "options": [],
+      "image": "bknqqaeqqplcnecqamtkmptsflpsbeff"
+    },
+    {
+      "id": 124,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "يا",
+      "options": [],
+      "image": "mdbfmrcbcsnsndakbomrpqalqldcpfqc"
+    },
+    {
+      "id": 125,
+      "type": "choose_3",
+      "question": "اختر من أ - ب - ج",
+      "answer": "ب",
+      "options": [
+        "أ",
+        "ب",
+        "ج"
+      ],
+      "image": "etsfapqqslncnpfasrsrlcbpbafnnkeb"
+    },
+    {
+      "id": 126,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "فى فى",
+      "options": [],
+      "image": "fdaqdopateornmrkbbktmopfrtbalqot"
+    },
+    {
+      "id": 127,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "العالى",
+      "options": [],
+      "image": "nnkatmcffqdonsmdskraornmclpnorlm"
+    },
+    {
+      "id": 128,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "أمين",
+      "options": [],
+      "image": "qqlknotodrmrntafabdcrlfmfkmaames"
+    },
+    {
+      "id": 129,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "على",
+      "options": [],
+      "image": "qfqeabfdocarnckarflnkpomasoqctqr"
+    },
+    {
+      "id": 130,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "يا",
+      "options": [],
+      "image": "mrfamnoltmsonkbsrtlbbqomamkqorke"
+    },
+    {
+      "id": 131,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "الا",
+      "options": [],
+      "image": "kqdcsdkfketcnsnrstenreoflctppokd"
+    },
+    {
+      "id": 132,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "أم",
+      "options": [],
+      "image": "qttbkffqsoccnqmsaaecdamkpempknkc"
+    },
+    {
+      "id": 133,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "ان",
+      "options": [],
+      "image": "rltsqppettdbnflfspscqqarfetednls"
+    },
+    {
+      "id": 134,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "غير غير",
+      "options": [],
+      "image": "dnqqleqtdsclnbbnbkcaplcsrbmnnnof"
+    },
+    {
+      "id": 135,
+      "type": "choose_4",
+      "question": "اختر من أ - ب - ج - د",
+      "answer": "د",
+      "options": [
+        "أ",
+        "ب",
+        "ج",
+        "د"
+      ],
+      "image": "lamdntkneetsnebpblalpkfbqbnnndtl"
+    },
+    {
+      "id": 136,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "ابن",
+      "options": [],
+      "image": "tkkrsplmpfsbndfnaaccqtqambskoood"
+    },
+    {
+      "id": 137,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "فى",
+      "options": [],
+      "image": "mrqslkksqsmlnbqlbclckckqeccmrnms"
+    },
+    {
+      "id": 138,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "بقاء",
+      "options": [],
+      "image": "csdsftffcsotnqkqrcsrnqkbktsadqtc"
+    },
+    {
+      "id": 139,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "حمارتك",
+      "options": [],
+      "image": "sfmotsadrfbdnnqlbdlpddtmlbtokqfc"
+    },
+    {
+      "id": 140,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "طبيبه",
+      "options": [],
+      "image": "katsktekbdtsnlparfbsmmrffbfnlpem"
+    },
+    {
+      "id": 141,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "على",
+      "options": [],
+      "image": "bqoqnrlkfkqmnpnprfaroklbfestmess"
+    },
+    {
+      "id": 142,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "اتقل",
+      "options": [],
+      "image": "eeqosfmderndnakraqltkssndqkbdlro"
+    },
+    {
+      "id": 143,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "بيوم",
+      "options": [],
+      "image": "dbsksoanfnranbqmsnrtncosstdlsblc"
+    },
+    {
+      "id": 144,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "ضاع",
+      "options": [],
+      "image": "ftmtrbcrdbfnnfbkbrkorkslsamemfkk"
+    },
+    {
+      "id": 145,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "يسرح",
+      "options": [],
+      "image": "aesttolsfdtonrroroaecsbsdpqffrpt"
+    },
+    {
+      "id": 146,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "تقرصينى",
+      "options": [],
+      "image": "mqqbkoksrrodnnstsmfafcarntksektp"
+    },
+    {
+      "id": 147,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "البطالة",
+      "options": [],
+      "image": "amqcspaorcmsnrbrbtndoppckemsredr"
+    },
+    {
+      "id": 148,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "التوب",
+      "options": [],
+      "image": "mssarfsnbersnfarsaetpepccsclalff"
+    },
+    {
+      "id": 149,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "أحسن",
+      "options": [],
+      "image": "krmlsfrqalccntbpbdeqokpqftmofsmt"
+    },
+    {
+      "id": 150,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "ثبات",
+      "options": [],
+      "image": "smtespdqtnsbnelprmccfdanbpfbrlom"
+    },
+    {
+      "id": 151,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "قالوا",
+      "options": [],
+      "image": "aekcndotplrenkfnamctmonetmepnrao"
+    },
+    {
+      "id": 152,
+      "type": "choose_3",
+      "question": "اختر من أ - ب - ج",
+      "answer": "أ",
+      "options": [
+        "أ",
+        "ب",
+        "ج"
+      ],
+      "image": "rknamelmmodlnompbfblmorkkflttnfs"
+    },
+    {
+      "id": 153,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "قبل",
+      "options": [],
+      "image": "kqckfoooqebcndafsmlcptdkmqspdoot"
+    },
+    {
+      "id": 154,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "معاه",
+      "options": [],
+      "image": "keersomnrdqfntoeabkorltpqodprams"
+    },
+    {
+      "id": 155,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "السما",
+      "options": [],
+      "image": "mnkekkqcbrapnmkobdrfsbbkobmracnt"
+    },
+    {
+      "id": 156,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "امه",
+      "options": [],
+      "image": "rsfttnrrrrnbntmpscknsonrnbeltckn"
+    },
+    {
+      "id": 157,
+      "type": "choose_3",
+      "question": "اختر من أ - ب - ج",
+      "answer": "ج",
+      "options": [
+        "أ",
+        "ب",
+        "ج"
+      ],
+      "image": "snmpefrbsbnsnetqbotrctefktelmrse"
+    },
+    {
+      "id": 158,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "الأم",
+      "options": [],
+      "image": "lpldktprspeanlearldaekbppppqrbma"
+    },
+    {
+      "id": 159,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "واستريح",
+      "options": [],
+      "image": "tdmoklmbfobcnnerssrsqmllqrpscbpr"
+    },
+    {
+      "id": 160,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "رزقك",
+      "options": [],
+      "image": "stlbtnobkmdendndrolodrebkcafromk"
+    },
+    {
+      "id": 161,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "الجوع",
+      "options": [],
+      "image": "kffanrkbptlbnmfnbrqbdbrrfnlksdrk"
+    },
+    {
+      "id": 162,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "ومسك",
+      "options": [],
+      "image": "tpekaflkkobnnnrdrnnpepneqanmqolr"
+    },
+    {
+      "id": 163,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "عطاك",
+      "options": [],
+      "image": "dpkcsockokdonldkafapbfetrsorsqmb"
+    },
+    {
+      "id": 164,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "الفرج",
+      "options": [],
+      "image": "ebspddeokmadnrksbeaspaneatmodtlp"
+    },
+    {
+      "id": 165,
+      "type": "opposite",
+      "question": "ما المقابل",
+      "answer": "الانتهاء",
+      "options": [],
+      "image": "epkreeaqrptqneeobaponcfkkemponfl"
+    },
+    {
+      "id": 166,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "وصوابعه",
+      "options": [],
+      "image": "flrdfcbqqskpndpbrkfprnnrpnmctpab"
+    },
+    {
+      "id": 167,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "يرشك",
+      "options": [],
+      "image": "tmbcebekknrmnffsrklkefnmlflkflla"
+    },
+    {
+      "id": 168,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "تعبد",
+      "options": [],
+      "image": "tenmrccelcnnnorpbaqpnclstcetldnb"
+    },
+    {
+      "id": 169,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "عشمنى",
+      "options": [],
+      "image": "nqqrnprlsbqcncaeamkroonoreprreqn"
+    },
+    {
+      "id": 170,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "أوله",
+      "options": [],
+      "image": "cekdmstanlrmntkoaeldqdqtelsknarc"
+    },
+    {
+      "id": 171,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "زى",
+      "options": [],
+      "image": "mqblpfmqadrannrsafprsqslksmsnsdr"
+    },
+    {
+      "id": 172,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "أعلى",
+      "options": [],
+      "image": "ndmkactbrdelnadbrnfqmrppmsmamanf"
+    },
+    {
+      "id": 173,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "ياعمى",
+      "options": [],
+      "image": "relftnbaelrbnkqprrordkrnlpcqodfm"
+    },
+    {
+      "id": 174,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "يجى",
+      "options": [],
+      "image": "coqfapdfmprmnbflrprebkpqqmtfonms"
+    },
+    {
+      "id": 175,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "اذا",
+      "options": [],
+      "image": "cmfmoqmlfsqqnaorbcrlrbortmekekmc"
+    },
+    {
+      "id": 176,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "على",
+      "options": [],
+      "image": "aspantsacdbbnsdcracstkoafmlpoaaa"
+    },
+    {
+      "id": 177,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "عليكم",
+      "options": [],
+      "image": "eofobbnltfmenbkbsqkbtkcbadfnpekd"
+    },
+    {
+      "id": 178,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "كل",
+      "options": [],
+      "image": "esltoecelrtpnsoosenqclplenmfkfoc"
+    },
+    {
+      "id": 179,
+      "type": "complete_proverb",
+      "question": "أكمل المثل الشعبي",
+      "answer": "اللى اللى",
+      "options": [],
+      "image": "qodsfeaclaarnttlbmrmkomkosedomsd"
+    },
+    {
+      "id": 180,
+      "type": "synonym",
+      "question": "ما المرادف",
+      "answer": "فساد",
+      "options": [],
+      "image": "kemdtdorntpfntnoreqtbokpekcmtsto"
+    }
+  ]
+}

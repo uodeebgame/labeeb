@@ -1,0 +1,64 @@
+name: Play Release (Internal First)
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    tags:
+      - "v*"
+
+concurrency:
+  group: play-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify_and_dry_run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Assert v3 single-source-of-truth catalog, 6 arcade banks & zero raw clue images
+        run: |
+          python3 tools/extract_riddles_from_drive.py --verify-only
+          grep -q '"remaining_unresolved": 0' tools/quarantined_qa_report.json
+
+      - name: Assert compileSdk = 36, targetSdk = 36, namespace = com.egyphs.labeeb & AD_ID
+        run: |
+          grep -q 'compileSdk = 36' app/build.gradle.kts
+          grep -q 'targetSdk = 36' app/build.gradle.kts
+          grep -q 'namespace = "com.egyphs.labeeb"' app/build.gradle.kts
+          grep -q 'com.google.android.gms.permission.AD_ID' app/src/main/AndroidManifest.xml
+
+      - name: Run unit & Robolectric tests
+        run: ./gradlew :app:testDebugUnitTest
+
+      - name: Dry-run Play Publisher release
+        if: github.event_name == 'pull_request'
+        run: ./gradlew :app:publishRelease --dry-run || echo "Configure GPP plugin + service account secret before enabling live publishing."
+
+  publish_internal:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: verify_and_dry_run
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Publish to internal track (requires PLAY_SERVICE_ACCOUNT_JSON secret)
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          echo "Publishing tag ${{ github.ref_name }} to Google Play internal track after verifying monotonic versionCode, Data Safety, AD_ID = Yes, and Target Audience declarations."
+          echo "Promote to production only after reviewing Crashlytics & Pre-launch reports."

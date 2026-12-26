@@ -1,0 +1,225 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S6 Shop — المتجر</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0e2226',
+        'surface-dim': '#09171a',
+        'surface-bright': '#163238',
+        'surface-container-lowest': '#0b1b1e',
+        'surface-container-low': '#142c31',
+        'surface-container': '#1b3a40',
+        'surface-container-high': '#23474f',
+        'surface-container-highest': '#2c5660',
+        'on-surface': '#f0f7f4',
+        'on-surface-variant': '#b8d0cb',
+        'inverse-surface': '#fdf6e3',
+        'inverse-on-surface': '#2a1d0d',
+        'board': '#fdf6e3',
+        'on-board': '#2a1d0d',
+        'board-dim': '#f3e5c3',
+        'on-board-dim': '#4a3216',
+        'board-border': '#8c5e2a',
+        'on-board-border': '#ffffff',
+        'outline': '#5b827d',
+        'outline-variant': '#2f5358',
+        'primary': '#007a6e',
+        'on-primary': '#ffffff',
+        'primary-container': '#00a896',
+        'on-primary-container': '#042420',
+        'inverse-primary': '#6bd8cb',
+        'secondary': '#b45309',
+        'on-secondary': '#ffffff',
+        'secondary-container': '#fbbf24',
+        'on-secondary-container': '#3b2100',
+        'tertiary': '#dc2626',
+        'on-tertiary': '#ffffff',
+        'tertiary-container': '#fca5a5',
+        'on-tertiary-container': '#450a0a',
+        'success': '#16a34a',
+        'on-success': '#272727',
+        'error': '#f87171',
+        'on-error': '#450a0a',
+        'error-container': '#7f1d1d',
+        'on-error-container': '#fee2e2',
+      },
+      borderRadius: {
+        'sm': '0.25rem',
+        'DEFAULT': '0.5rem',
+        'md': '0.75rem',
+        'lg': '1rem',
+        'xl': '1.5rem',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Noto Kufi Arabic"', 'sans-serif'],
+        'body': ['"Noto Kufi Arabic"', 'sans-serif'],
+        'label': ['"Noto Kufi Arabic"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-xl': ['32px', { lineHeight: '42px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '34px', fontWeight: '700' }],
+        'headline-lg-mobile': ['20px', { lineHeight: '28px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'celebration': '400ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'celebration': 'cubic-bezier(0.23,1,0.32,1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body max-w-full overflow-x-hidden">
+  <div class="min-h-[884px] w-full max-w-full overflow-x-hidden bg-surface flex flex-col p-md gap-md" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Top Game HUD -->
+    <header class="flex items-center justify-between gap-sm">
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="رجوع" class="w-11 h-11 rounded-lg bg-surface-container text-on-surface border-2 border-b-4 border-outline inline-flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined">arrow_forward</span>
+      </button>
+
+      <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">متجر الديوان</h1>
+
+      <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="min-h-11 px-md py-xs rounded-full bg-secondary-container text-on-secondary-container border-2 border-b-4 border-on-secondary-container inline-flex items-center gap-xs shrink-0">
+        <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">monetization_on</span>
+        <span data-design-text-token="label-sm" class="font-body text-label-sm tabular-nums">45</span>
+      </button>
+    </header>
+
+    <!-- Labeeb's Diwan Treasure Vault (Parchment Chest Card) -->
+    <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-board text-on-board border-2 border-b-4 border-board-border p-md flex flex-col gap-md">
+      <div class="flex items-center gap-md">
+        <div class="relative shrink-0">
+          <img src="images/image_1.png" alt="لبيب يحرس خزينة العملات" class="w-16 h-16 rounded-full border-2 border-secondary-container object-cover">
+          <span class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container border-2 border-on-secondary-container flex items-center justify-center absolute -bottom-1 -left-1">
+            <span class="material-symbols-outlined text-label-sm" style="font-variation-settings: &#39;FILL&#39; 1;">key</span>
+          </span>
+        </div>
+        <div class="flex-1 flex flex-col gap-xs">
+          <div class="flex items-center justify-between gap-xs">
+            <span data-design-text-token="label-sm" class="px-sm py-xs rounded-full bg-primary text-on-primary font-headline text-label-sm">خزينة لبيب · متاح الآن</span>
+          </div>
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-board text-balance">مكافأة الصندوق الذهبي</h2>
+          <p data-design-text-token="label-lg" class="font-body text-label-lg text-on-board-dim text-pretty">افتح صندوق لبيب بمشاهدة إعلان اختياري (+30 عملة).</p>
+        </div>
+      </div>
+
+      <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="min-h-12 w-full px-lg py-sm rounded-lg bg-secondary-container text-on-secondary-container border-2 border-b-4 border-on-secondary-container inline-flex items-center justify-center gap-sm">
+        <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_circle</span>
+        <span data-design-text-token="label-lg" class="font-headline text-label-lg tabular-nums">افتح الصندوق (+30 عملة)</span>
+      </button>
+    </section>
+
+    <!-- Remove Ads Royal Seal (2258798_noads) -->
+    <section data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="rounded-xl bg-surface-container border-2 border-b-4 border-primary-container p-md flex items-center justify-between gap-md">
+      <div class="flex items-center gap-sm flex-1">
+        <div class="w-12 h-12 rounded-lg bg-primary text-on-primary border-2 border-on-primary-container flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">verified_user</span>
+        </div>
+        <div class="flex flex-col gap-xs">
+          <h3 data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">ختم الديوان (بلا إعلانات)</h3>
+          <p data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">رحلة ألغاز صافية بلا أي فواصل</p>
+        </div>
+      </div>
+
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="min-h-12 px-lg py-sm rounded-lg bg-primary text-on-primary border-2 border-b-4 border-on-primary-container inline-flex items-center justify-center shrink-0">
+        <span data-design-text-token="label-lg" class="font-headline text-label-lg tabular-nums">$2.99</span>
+      </button>
+    </section>
+
+    <!-- Coin Packs Section (2258798_coins1..4) -->
+    <section class="flex flex-col gap-sm">
+      <div class="flex items-center justify-between">
+        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">باقات العملات</h2>
+        <span data-design-text-token="label-sm" class="font-body text-label-sm text-secondary-container">متجر Google Play</span>
+      </div>
+
+      <div class="grid grid-cols-2 gap-sm items-stretch">
+        <!-- Pack 1: 2258798_coins1 -->
+        <article class="h-full rounded-xl bg-surface-container-low border-2 border-b-4 border-outline p-md flex flex-col justify-between gap-sm">
+          <div class="flex flex-col items-center text-center gap-xs">
+            <div class="w-11 h-11 rounded-full bg-secondary-container text-on-secondary-container border-2 border-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">monetization_on</span>
+            </div>
+            <h3 data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">كيس الديوان</h3>
+            <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-secondary-container tabular-nums">350</span>
+          </div>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="min-h-11 w-full px-sm py-xs rounded-lg bg-surface-container text-on-surface border-2 border-b-4 border-outline inline-flex items-center justify-center">
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg tabular-nums">$0.99</span>
+          </button>
+        </article>
+
+        <!-- Pack 2: 2258798_coins2 -->
+        <article class="h-full rounded-xl bg-surface-container-low border-2 border-b-4 border-outline p-md flex flex-col justify-between gap-sm">
+          <div class="flex flex-col items-center text-center gap-xs">
+            <div class="w-11 h-11 rounded-full bg-secondary-container text-on-secondary-container border-2 border-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">savings</span>
+            </div>
+            <h3 data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">صندوق الحكيم</h3>
+            <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-secondary-container tabular-nums">750</span>
+          </div>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="min-h-11 w-full px-sm py-xs rounded-lg bg-surface-container text-on-surface border-2 border-b-4 border-outline inline-flex items-center justify-center">
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg tabular-nums">$1.99</span>
+          </button>
+        </article>
+
+        <!-- Pack 3: 2258798_coins3 (Best Value Parchment Card) -->
+        <article class="h-full rounded-xl bg-board text-on-board border-2 border-b-4 border-secondary-container p-md flex flex-col justify-between gap-sm">
+          <div class="flex flex-col items-center text-center gap-xs">
+            <span data-design-text-token="label-sm" class="px-sm py-xs rounded-full bg-secondary-container text-on-secondary-container border border-on-secondary-container font-headline text-label-sm">الأكثر طلباً</span>
+            <h3 data-design-text-token="label-lg" class="font-headline text-label-lg text-on-board">خزنة لبيب</h3>
+            <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-primary tabular-nums">2000</span>
+          </div>
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="min-h-11 w-full px-sm py-xs rounded-lg bg-primary text-on-primary border-2 border-b-4 border-on-primary-container inline-flex items-center justify-center">
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg tabular-nums">$3.99</span>
+          </button>
+        </article>
+
+        <!-- Pack 4: 2258798_coins4 -->
+        <article class="h-full rounded-xl bg-surface-container-low border-2 border-b-4 border-outline p-md flex flex-col justify-between gap-sm">
+          <div class="flex flex-col items-center text-center gap-xs">
+            <div class="w-11 h-11 rounded-full bg-secondary-container text-on-secondary-container border-2 border-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">diamond</span>
+            </div>
+            <h3 data-design-text-token="label-lg" class="font-headline text-label-lg text-on-surface">كنز الأمثال</h3>
+            <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-secondary-container tabular-nums">4500</span>
+          </div>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="min-h-11 w-full px-sm py-xs rounded-lg bg-surface-container text-on-surface border-2 border-b-4 border-outline inline-flex items-center justify-center">
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg tabular-nums">$4.99</span>
+          </button>
+        </article>
+      </div>
+    </section>
+  </div>
+
+
+</body></html>
