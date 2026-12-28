@@ -1,4 +1,5 @@
 import com.google.gms.googleservices.GoogleServicesPlugin.MissingGoogleServicesStrategy
+import java.util.Properties
 
 plugins {
   alias(libs.plugins.android.application)
@@ -6,6 +7,7 @@ plugins {
   alias(libs.plugins.google.devtools.ksp)
   alias(libs.plugins.secrets)
   alias(libs.plugins.google.services)
+  alias(libs.plugins.play.publisher)
 }
 
 android {
@@ -25,18 +27,39 @@ android {
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }
 
+  val keystoreProps = Properties().apply {
+    val f = rootProject.file("keystore.properties")
+    if (f.exists()) f.inputStream().use { load(it) }
+  }
+  val localEnvProps = Properties().apply {
+    val f = rootProject.file(".env")
+    if (f.exists()) f.inputStream().use { load(it) }
+  }
+  fun envOrLocal(key: String): String =
+    System.getenv(key) ?: localEnvProps.getProperty(key) ?: ""
+
+  val testAdmobAppId = "ca-app-pub-3940256099942544~3347511713"
+  val testAdmobRewardedUnitId = "ca-app-pub-3940256099942544/5224354917"
+
   // Do not remove or modify these signingConfigs. They are necessary for building, installing,
   // and updating Android apps in AI Studio.
   signingConfigs {
     create("release") {
-      val keystorePath = System.getenv("KEYSTORE_PATH") ?: "${rootDir}/my-upload-key.jks"
+      val keystorePath =
+        System.getenv("KEYSTORE_PATH")
+          ?: keystoreProps.getProperty("storeFile")?.let { rootProject.file(it).path }
+          ?: "${rootDir}/upload-keystore.jks"
       storeFile = file(keystorePath)
-      storePassword = System.getenv("STORE_PASSWORD")
-      keyAlias = "upload"
-      keyPassword = System.getenv("KEY_PASSWORD")
+      storePassword = System.getenv("STORE_PASSWORD") ?: keystoreProps.getProperty("storePassword")
+      keyAlias = System.getenv("KEY_ALIAS") ?: keystoreProps.getProperty("keyAlias") ?: "upload"
+      keyPassword = System.getenv("KEY_PASSWORD") ?: keystoreProps.getProperty("keyPassword")
     }
     create("debugConfig") {
-      storeFile = file("${rootDir}/debug.keystore")
+      // Prefer the AI Studio project keystore when present; otherwise use the standard
+      // Android SDK user debug keystore so debug builds succeed on clean checkouts/CI.
+      val localDebugKeystore = rootProject.file("debug.keystore")
+      val defaultDebugKeystore = file("${System.getProperty("user.home")}/.android/debug.keystore")
+      storeFile = if (localDebugKeystore.exists()) localDebugKeystore else defaultDebugKeystore
       storePassword = "android"
       keyAlias = "androiddebugkey"
       keyPassword = "android"
@@ -49,23 +72,21 @@ android {
       isMinifyEnabled = false
       proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
       buildConfigField("boolean", "IS_TEST_ADS", "false")
-      buildConfigField(
-        "String",
-        "ADMOB_REWARDED_UNIT_ID",
-        "\"${System.getenv("ADMOB_REWARDED_UNIT_ID") ?: ""}\""
-      )
+      val releaseAppId = envOrLocal("ADMOB_APP_ID")
+      val releaseRewardedUnitId = envOrLocal("ADMOB_REWARDED_UNIT_ID")
+      buildConfigField("String", "ADMOB_APP_ID", "\"$releaseAppId\"")
+      buildConfigField("String", "ADMOB_REWARDED_UNIT_ID", "\"$releaseRewardedUnitId\"")
+      manifestPlaceholders["ADMOB_APP_ID"] = releaseAppId
       // Do not remove or modify this signingConfig assignment. It is necessary for Android apps in
       // AI Studio.
       signingConfig = signingConfigs.getByName("release")
     }
     debug {
       buildConfigField("boolean", "IS_TEST_ADS", "true")
-      // Official Google Mobile Ads rewarded test unit ID (safe for debug/CI/pre-launch).
-      buildConfigField(
-        "String",
-        "ADMOB_REWARDED_UNIT_ID",
-        "\"ca-app-pub-3940256099942544/5224354917\""
-      )
+      // Official Google Mobile Ads test IDs (safe for debug/CI/pre-launch).
+      buildConfigField("String", "ADMOB_APP_ID", "\"$testAdmobAppId\"")
+      buildConfigField("String", "ADMOB_REWARDED_UNIT_ID", "\"$testAdmobRewardedUnitId\"")
+      manifestPlaceholders["ADMOB_APP_ID"] = testAdmobAppId
       // Do not remove or modify this signingConfig assignment. It is necessary for Android apps in
       // AI Studio.
       signingConfig = signingConfigs.getByName("debugConfig")
@@ -92,9 +113,32 @@ secrets {
   propertiesFileName = ".env"
   defaultPropertiesFileName = ".env.example"
   ignoreList.add("FIREBASE_APPCHECK_DEBUG_TOKEN")
+  // Generated with proper quoting from env/.env in buildTypes above.
+  ignoreList.add("ADMOB_APP_ID")
+  ignoreList.add("ADMOB_REWARDED_UNIT_ID")
 }
 
-googleServices { missingGoogleServicesStrategy = MissingGoogleServicesStrategy.WARN }
+googleServices { missingGoogleServicesStrategy = MissingGoogleServicesStrategy.IGNORE }
+
+// Google Play Publisher: upload AAB + sync listing metadata.
+// Credentials come from env/secret; nothing secret is committed.
+// Only contact the Play API when actually publishing; local assembleRelease/bundleRelease
+// must succeed offline (and in CI verification jobs without Play credentials).
+val isPublishingToPlay = gradle.startParameter.taskNames.any {
+  it.contains("publish", ignoreCase = true)
+}
+play {
+  val creds = rootProject.file(System.getenv("GOOGLE_APPLICATION_CREDENTIALS") ?: "play-service-account.json")
+  defaultToAppBundles.set(true)
+  track.set("internal")
+  releaseStatus.set(com.github.triplet.gradle.androidpublisher.ReleaseStatus.COMPLETED)
+  if (isPublishingToPlay && creds.exists()) {
+    serviceAccountCredentials.set(creds)
+    resolutionStrategy.set(com.github.triplet.gradle.androidpublisher.ResolutionStrategy.AUTO)
+  } else {
+    resolutionStrategy.set(com.github.triplet.gradle.androidpublisher.ResolutionStrategy.IGNORE)
+  }
+}
 
 // Some unused dependencies are commented out below instead of being removed.
 // This makes it easy to add them back in the future if needed.
@@ -121,6 +165,8 @@ dependencies {
   implementation(libs.androidx.navigation.compose)
   implementation(libs.androidx.room.ktx)
   implementation(libs.androidx.room.runtime)
+  implementation(libs.play.services.ads)
+  implementation(libs.billing.ktx)
   // implementation(libs.coil.compose)
   // implementation(libs.converter.moshi)
   // implementation(libs.firebase.ai)

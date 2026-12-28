@@ -1,4 +1,4 @@
-Labeeb: Arabic Riddles v3.0.0:
-• 623-level curated Arabic campaign spanning proverbs, synonyms, opposites, and letter-sequence puzzles along a smooth 0.0–10.0 curve.
+Labeeb: Arabic Riddles v2.1.0:
+• 585-level curated Arabic campaign spanning proverbs, synonyms, opposites, and letter-sequence puzzles along a smooth 0.0–10.0 curve.
 • All 5 gameplay mechanics integrated across campaign progression: Diwan Letters, Proverb Rain, Root Hunter, Tashkeel Caravan, and Root Snake.
 • Calibrated Tier/XP/Rank reward curve plus 4 quick-play Arabic Arcade modes and 4 Endless Mastery Packs.

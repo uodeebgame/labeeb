@@ -413,35 +413,45 @@ class LabeebCatalogRobolectricTest {
     context.deleteDatabase(dbName)
   }
 
+  @OptIn(ExperimentalCoroutinesApi::class)
   @Test
   fun recordLevelSolvedByLabeeb_doesNotCountAsSelfSolvedOrAwardStarsCoins() = runBlocking {
+    // DataStore edit() resumes on Dispatchers.Main; runBlocking on Robolectric's main
+    // thread deadlocks unless Main is backed by an UnconfinedTestDispatcher.
+    // We use a local dispatcher to prevent interference with the global Main dispatcher.
+    val testDispatcher = UnconfinedTestDispatcher()
+    Dispatchers.setMain(testDispatcher)
     val context = ApplicationProvider.getApplicationContext<Context>()
     val db = Room.inMemoryDatabaseBuilder(
       context,
       LabeebDatabase::class.java
     ).allowMainThreadQueries().build()
-    val prefs = PreferencesManager(context)
-    val seeder = ExtractedPuzzleSeeder(context)
-    val repo = GameRepository(
-      dao = db.labeebDao(),
-      prefs = prefs,
-      seeder = seeder,
-      adGate = RewardedAdGate(),
-      billingAdapter = OfflineBillingClientAdapter()
-    )
+    try {
+      val prefs = PreferencesManager(context)
+      val seeder = ExtractedPuzzleSeeder(context)
+      val repo = GameRepository(
+        dao = db.labeebDao(),
+        prefs = prefs,
+        seeder = seeder,
+        adGate = RewardedAdGate(),
+        billingAdapter = OfflineBillingClientAdapter()
+      )
 
-    val level2 = repo.getPuzzleByDisplay(2)!!
-    val outcome = repo.recordLevelSolvedByLabeeb(level2)
-    assertTrue(outcome.solvedByLabeeb)
-    assertEquals(0, outcome.stars)
-    assertEquals(0, outcome.baseCoins)
-    assertEquals(0, outcome.xpEarned)
+      val level2 = repo.getPuzzleByDisplay(2)!!
+      val outcome = repo.recordLevelSolvedByLabeeb(level2)
+      assertTrue(outcome.solvedByLabeeb)
+      assertEquals(0, outcome.stars)
+      assertEquals(0, outcome.baseCoins)
+      assertEquals(0, outcome.xpEarned)
 
-    val saved = db.labeebDao().getProgress(level2.id)!!
-    assertFalse(saved.solved)
-    assertTrue(saved.solvedByLabeeb)
-    assertEquals(0, saved.stars)
-    db.close()
+      val saved = db.labeebDao().getProgress(level2.id)!!
+      assertFalse(saved.solved)
+      assertTrue(saved.solvedByLabeeb)
+      assertEquals(0, saved.stars)
+    } finally {
+      db.close()
+      Dispatchers.resetMain()
+    }
   }
 
   @OptIn(ExperimentalCoroutinesApi::class)
